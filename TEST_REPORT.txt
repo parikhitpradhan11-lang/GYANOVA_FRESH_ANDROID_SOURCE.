@@ -1,0 +1,28 @@
+GYANOVA SOURCE VALIDATION REPORT
+Date: 2026-12-09
+
+PASS
+- ZIP archive integrity check (unzip -t)
+- JavaScript syntax check (node --check app.js)
+- Static HTML ID uniqueness check (54 IDs; no duplicates)
+- Static JavaScript-to-HTML ID reference check (48 distinct references; no missing IDs)
+- Source package contains Android GitHub Actions workflow
+
+BLOCKED / NOT VERIFIED
+- npm dependency installation: BLOCKED by DNS/network error EAI_AGAIN to registry.npmjs.org
+- Vite production build: NOT RUN because dependencies could not be installed
+- Capacitor Android project generation: NOT RUN
+- Gradle APK build: NOT RUN
+- Real-device microphone permission and recognition: NOT TESTED
+- Real-device text-to-speech: NOT TESTED (voice availability differs by device/language)
+- Camera, OCR and PDF end-to-end: NOT TESTED on Android device
+
+Pinned package versions in package.json:
+- @capacitor/core 6.2.0
+- @capacitor/android 6.2.0
+- @capacitor/cli 6.2.0
+- @capacitor-community/speech-recognition 6.0.0
+- @capacitor-community/text-to-speech 5.0.0
+- vite 5.4.14
+
+The app source has been statically checked, but a complete APK build and device test cannot be claimed. Run the included GitHub Actions workflow with registry access; then install the resulting APK and test voice, camera, OCR, and PDF on the target Android device.
